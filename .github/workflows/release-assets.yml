@@ -18,6 +18,8 @@ permissions:
 
 jobs:
   assets:
+    # openGym Plus: its releases (plus-*) carry the iPhone .ipa only, no APK to check.
+    if: ${{ !startsWith(github.event.inputs.tag || github.event.release.tag_name, 'plus-') }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
