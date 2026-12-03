@@ -14,6 +14,12 @@
       "tintColor": "30D158",
       "versions": [
         {
+          "version": "1.4.6.1",
+          "date": "2026-12-03T21:35:57Z",
+          "size": 221357948,
+          "downloadURL": "https://github.com/TheBlackSide243/openGym/releases/download/plus-1.4.6.1/openGym-plus-unsigned.ipa"
+        },
+        {
           "version": "1.4.5.1",
           "date": "2026-11-19T10:20:49Z",
           "size": 220600345,
@@ -33,10 +39,10 @@
         }
       ],
       "appPermissions": {},
-      "version": "1.4.5.1",
-      "versionDate": "2026-11-19T10:20:49Z",
-      "size": 220600345,
-      "downloadURL": "https://github.com/TheBlackSide243/openGym/releases/download/plus-1.4.5.1/openGym-plus-unsigned.ipa"
+      "version": "1.4.6.1",
+      "versionDate": "2026-12-03T21:35:57Z",
+      "size": 221357948,
+      "downloadURL": "https://github.com/TheBlackSide243/openGym/releases/download/plus-1.4.6.1/openGym-plus-unsigned.ipa"
     }
   ],
   "news": []
