@@ -3,7 +3,7 @@
 **🇮🇹 Versione non ufficiale di [openGym](https://github.com/DuarteSantos8/openGym) con funzioni in più, da provare.**
 **🇬🇧 An unofficial build of [openGym](https://github.com/DuarteSantos8/openGym) with extra features, for anyone to try.**
 
-Basata su openGym **1.4.5** (il widget live dell'allenamento, gli orologi ridisegnati con un solo recupero per telefono e orologio, circuiti, AMRAP ed EMOM, il Coach che fa le cose che gli chiedi, la voce per gli avvisi, trainer e libreria della comunità per chi ha un server, sei nuove lingue…), con le aggiunte qui sotto. · *Based on openGym **1.4.5** (the live workout widget, the redesigned watches with one rest for phone and watch, circuits, AMRAP and EMOM, a Coach that does what you ask, voice cues, trainers and a community library for self-hosters, six new languages…), with the additions below.*
+Basata su openGym **1.4.6** (il calendario dell'Avvento e la neve da scuotere, le novità mostrate dopo un aggiornamento, i manubri che hai davvero in palestra, l'allenamento passato scritto a mano, la tua rampa di riscaldamento, Home e Statistiche da ordinare come vuoi, un gran giro di migliorie per gli orologi, il giapponese…), con le aggiunte qui sotto. · *Based on openGym **1.4.6** (the advent calendar and snow you can shake, what's new after an update, the dumbbells your gym really has, a past workout typed out, your own warm-up ramp, Home and Stats yours to arrange, a big round for the watches, Japanese…), with the additions below.*
 
 Non è il progetto ufficiale né è affiliato con esso. Le stesse modifiche sono proposte all'originale come pull request ([#590](https://github.com/DuarteSantos8/openGym/pull/590), [#680](https://github.com/DuarteSantos8/openGym/pull/680), [#681](https://github.com/DuarteSantos8/openGym/pull/681), [#722](https://github.com/DuarteSantos8/openGym/pull/722), [#871](https://github.com/DuarteSantos8/openGym/pull/871), [#872](https://github.com/DuarteSantos8/openGym/pull/872), [#873](https://github.com/DuarteSantos8/openGym/pull/873), [#879](https://github.com/DuarteSantos8/openGym/pull/879)). Licenza AGPL-3.0-or-later, come l'originale.
 *Not the official project and not affiliated with it. The same changes are proposed upstream as pull requests. AGPL-3.0-or-later, like the original.*
@@ -17,7 +17,7 @@ Non è il progetto ufficiale né è affiliato con esso. Le stesse modifiche sono
 | **Musica**: barra con brano in corso e comandi, sempre visibile; Spotify collegato all'account openGym (o per dispositivo) e Apple Music nell'app iPhone; si spegne e si riaccende in Impostazioni → Funzioni | **Music**: a bar with what plays and its controls, always at hand; Spotify on the openGym account (or per device) and Apple Music in the iPhone app; turned off and on in Settings → Features |
 | **Coach**: domande libere in chat, legge anche i dati di Salute | **Coach**: ask it anything in the chat; it reads the Health data too |
 | **Allenamento**: esercizi extra in sessione, regolazioni e foto del macchinario sotto ogni esercizio (Impostazioni → Funzioni); a fine allenamento un incoraggiamento a farne un altro e gli extra che aggiungi più spesso | **Workouts**: extra exercises in a session, machine settings and a photo of the machine under each exercise (Settings → Features); at the end of a workout, a cheer to do one more and the extras you add most |
-| **Interfaccia**: Home con widget Salute, Impostazioni nella barra delle schede, barra a destra su schermi larghi (iPhone in orizzontale, pieghevoli) o quando vuoi, voce Coach per l'admin | **Interface**: Home with Health widgets, Settings in the tab bar, the tab bar on the right on wide screens (a phone on its side, foldables) or whenever you like, a Coach row for admins |
+| **Interfaccia**: Home con la scheda Salute (i suoi widget, da ordinare con le altre in Personalizza), Impostazioni nella barra delle schede, barra a destra su schermi larghi (iPhone in orizzontale, pieghevoli) o quando vuoi, voce Coach per l'admin | **Interface**: Home with the Health card (its widgets, arranged with the rest in Customize), Settings in the tab bar, the tab bar on the right on wide screens (a phone on its side, foldables) or whenever you like, a Coach row for admins |
 | **Primo utente = amministratore** (disattivabile con `FIRST_USER_ADMIN=0`) | **First profile = admin** (`FIRST_USER_ADMIN=0` turns it off) |
 
 ### Provala con Docker · Try it with Docker
@@ -156,7 +156,7 @@ if you want to try it before installing anything.
   sign-in can be switched on per instance; new devices pair with a one-time code or QR.
 - Two devices editing at once merge field by field instead of overwriting each other (see
   [sync](#how-sync-works)).
-- Import from FitNotes, Strong, Hevy (CSV or API key) and Apple Health weight exports. Export
+- Import from FitNotes, Strong, Hevy (CSV or API key), Anneal and Apple Health weight exports. Export
   everything as one JSON file, or your workouts and body data as a spreadsheet (CSV).
 - Share a plan as a small file or print it as a PDF.
 - Optional admin dashboard with invite-only signup and an activity log.
