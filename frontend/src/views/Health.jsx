@@ -155,7 +155,7 @@ function DayDetail({ type, from }) {
       <button className="iconbtn" style={{ width: 30, height: 30, fontSize: 15 }} onClick={() => shift(1)} aria-label={t('Next day')}><Icon name="chevronRight" /></button>
     </div>
     {shown == null ? <div className="empty small">…</div>
-      : shown.length ? <div className="chart"><LineChart points={shown} h={140} unit={chartUnit(type, S)} color={metricOf(type)?.color} hours /></div>
+      : shown.length ? <div className="chart"><LineChart points={shown} h={140} unit={chartUnit(type, S)} color={metricOf(type)?.color} hours ariaLabel={label(type) + ', ' + fmtDate(day, true)} /></div>
         : <div className="empty small">{t('No readings yet')}</div>}
   </>
 }
@@ -197,7 +197,7 @@ function MetricDetail({ type, close }) {
     </div>
     <div style={{ height: 12 }} />
     <Segmented className="seg-range" value={range} onChange={setRange} options={RANGE_OPTS()} />
-    <div className="chart"><LineChart points={points} h={170} unit={chartUnit(type, S)} color={m?.color} /></div>
+    <div className="chart"><LineChart points={points} h={170} unit={chartUnit(type, S)} color={m?.color} ariaLabel={label(type)} /></div>
     {(range === 'year' || range === 'all') && m?.daily === 'sum' && <div className="small dim">{t('Each point is the daily average of its week or month.')}</div>}
     {DAY_KINDS.has(m?.kind) && latest && <DayDetail type={type} from={latest.d} />}
     <h4 className="sec" style={{ marginTop: 16 }}>{t('History')}</h4>
@@ -229,7 +229,7 @@ export function MetricCard({ S, type }) {
     <div className="small dim">{latest
       ? (latest.delta && fmtHealthDelta(type, latest.delta, S) ? `${fmtHealthDelta(type, latest.delta, S)} · ` : '') + fmtDate(latest.d, true)
       : t('No data yet')}</div>
-    {spark.length > 1 && <div className="health-spark"><LineChart points={spark} h={40} axes={false} color={m.color} /></div>}
+    {spark.length > 1 && <div className="health-spark"><LineChart points={spark} h={40} axes={false} color={m.color} ariaLabel={label(type)} /></div>}
   </button>
 }
 
