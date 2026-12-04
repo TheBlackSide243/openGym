@@ -227,6 +227,8 @@ export function coachRoutes({ json, readBody, readSession, requireAdmin }) {
         })),
         model: cfgStore.modelFor(cfg),
         models: cfg.models,
+        useLoadedModel: cfg.useLoadedModel === true,
+        warmup: cfg.warmup !== false,
         baseUrl: cfgStore.providerMeta(cfg).http ? baseUrlFor(cfg.provider, cfg) : null,
         // Extra static headers this endpoint is called with (compatible endpoints only).
         // Values, not just names: the admin wrote them and needs to see them to edit them.
@@ -306,6 +308,8 @@ export function coachRoutes({ json, readBody, readSession, requireAdmin }) {
         patch.providerOptions = { ...current.providerOptions, ...(patch.providerOptions || {}), [target]: next };
       }
       if (body.community !== undefined) patch.community = !!body.community;
+      if (body.useLoadedModel !== undefined) patch.useLoadedModel = !!body.useLoadedModel;
+      if (body.warmup !== undefined) patch.warmup = !!body.warmup;
       if (body.web !== undefined) patch.web = !!body.web;
       // The routines library's index (docs/ROUTINES_LIBRARY.md): an https address, 'off', or '' for the default.
       if (body.routinesUrl !== undefined) {

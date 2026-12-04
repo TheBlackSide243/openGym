@@ -326,6 +326,20 @@ export default function AdminCoach() {
           <Button size="sm" variant="tinted" icon="reset" disabled={busy} onClick={loadModels}>{models ? adminT("Refresh list") : adminT("List models")}</Button>
           {models && models.length ? <span className="dim small" style={{ alignSelf: 'center' }}>{models.length}{' '}{adminT("served by the provider")}</span> : null}
         </div>}
+        {d.provider === 'compatible' && <>
+          <div className="row between" style={{ gap: 12, alignItems: 'flex-start', marginTop: 12 }}>
+            <div className="adm-hint" style={{ margin: 0 }}>
+              <b>{adminT("Use the model already loaded")}</b>{' '}{adminT("For an Ollama server: each run uses whichever model it has in memory, so the Coach never swaps out a model another app is using. The model above is used only when none is loaded.")}
+            </div>
+            <Switch checked={!!d.useLoadedModel} disabled={busy} onChange={v => patch({ useLoadedModel: v })} />
+          </div>
+          <div className="row between" style={{ gap: 12, alignItems: 'flex-start', marginTop: 12 }}>
+            <div className="adm-hint" style={{ margin: 0 }}>
+              <b>{adminT("Keep the model warm")}</b>{' '}{adminT("Sends the Coach's rules once at start and every half hour, so the next review answers quickly. Switch it off if other apps share the same server: the first Coach answer after a pause is then slower.")}
+            </div>
+            <Switch checked={d.warmup !== false} disabled={busy} onChange={v => patch({ warmup: v })} />
+          </div>
+        </>}
       </Step>
 
       {/* ---------- test ---------- */}

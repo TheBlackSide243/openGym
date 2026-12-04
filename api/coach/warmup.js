@@ -14,6 +14,7 @@ import * as cfgStore from './config.js';
 import { adapterFor } from './adapters/index.js';
 import { buildPromptParts } from './core/prompt.js';
 import { fetchFor } from './node-fetch.js';
+import { wantsLoaded, loadedModel } from './loaded-model.js';
 
 const INTERVAL_MS = 30 * 60000;
 const TIMEOUT_MS = 10 * 60000;
@@ -29,6 +30,8 @@ let running = false;
 export async function warmOnce({ log = console, fetch: fetchImpl } = {}) {
   const cfg = cfgStore.load();
   if (!cfgStore.isEnabled() || cfg.provider !== 'compatible') return { skipped: true };
+  // Switched off by the admin: the model is left alone between Coach runs.
+  if (cfg.warmup === false) return { skipped: true };
   const adapter = adapterFor(cfg.provider);
   if (!adapter || adapter.spawns !== false) return { skipped: true };
   // A keyed endpoint is not a model on this machine. It is a hosted API, often a gateway in
@@ -38,6 +41,12 @@ export async function warmOnce({ log = console, fetch: fetchImpl } = {}) {
   const stored = cfgStore.authFor(cfg);
   if (cfg.authMode === 'profile' || (stored && stored.data)) return { skipped: true };
   if (running) return { skipped: true };
+  // "Use the loaded model": warm whatever is in memory, and never load one just to warm it.
+  let model = cfgStore.modelFor(cfg);
+  if (wantsLoaded(cfg)) {
+    model = await loadedModel(cfg, fetchImpl);
+    if (!model) return { skipped: true };
+  }
   running = true;
   try {
     for (const kind of KINDS) {
@@ -47,7 +56,7 @@ export async function warmOnce({ log = console, fetch: fetchImpl } = {}) {
         cfg,
         system: parts.system,
         prompt: 'Reply with exactly {"coach_contract":1} and nothing else.',
-        model: cfgStore.modelFor(cfg),
+        model,
         timeoutMs: TIMEOUT_MS,
         fetch: fetchImpl || fetchFor(TIMEOUT_MS)
       });

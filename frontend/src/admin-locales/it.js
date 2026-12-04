@@ -262,4 +262,8 @@ export default {
   ", complete its normal browser sign-in, then paste the token it prints here. This app never opens or handles Claude’s authorization flow.": ", completa il normale accesso nel browser e incolla qui il token stampato. Questa app non apre né gestisce il flusso di autorizzazione di Claude.",
   '{0} users · {1} active this week': '{0} utenti · {1} attivi questa settimana',
   'unknown caller': 'richiedente sconosciuto',
+  "Use the model already loaded": "Usa il modello già caricato",
+  "For an Ollama server: each run uses whichever model it has in memory, so the Coach never swaps out a model another app is using. The model above is used only when none is loaded.": "Per un server Ollama: ogni richiesta usa il modello che ha già in memoria, così il Coach non toglie mai un modello che sta usando un'altra app. Il modello qui sopra si usa solo quando non ce n'è nessuno caricato.",
+  "Keep the model warm": "Tieni pronto il modello",
+  "Sends the Coach's rules once at start and every half hour, so the next review answers quickly. Switch it off if other apps share the same server: the first Coach answer after a pause is then slower.": "Manda le regole del Coach all'avvio e ogni mezz'ora, così la revisione successiva risponde subito. Spegnilo se altre app usano lo stesso server: la prima risposta del Coach dopo una pausa sarà più lenta.",
 }

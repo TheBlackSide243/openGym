@@ -7554,6 +7554,16 @@ main.api-main .lead { color: var(--fg-2); max-width: 58ch; margin: 14px 0 0; fon
     <span class="p-desc">Offer the cohort comparison on this instance.</span>
   </div>
   <div class="prow">
+    <span class="p-name">useLoadedModel</span>
+    <span class="p-type">boolean</span>
+    <span class="p-desc">Compatible endpoint that is an Ollama server: use the model it already has in memory (GET /api/ps), the chosen model only when none is loaded.</span>
+  </div>
+  <div class="prow">
+    <span class="p-name">warmup</span>
+    <span class="p-type">boolean</span>
+    <span class="p-desc">Ping a local endpoint at boot and every half hour to keep its prompt cache warm (default true).</span>
+  </div>
+  <div class="prow">
     <span class="p-name">caps</span>
     <span class="p-type">object</span>
     <span class="p-desc"></span>
@@ -10549,6 +10559,16 @@ main.api-main .lead { color: var(--fg-2); max-width: 58ch; margin: 14px 0 0; fon
     <span class="p-name">community</span>
     <span class="p-type">boolean</span>
     <span class="p-desc"></span>
+  </div>
+  <div class="prow">
+    <span class="p-name">useLoadedModel</span>
+    <span class="p-type">boolean</span>
+    <span class="p-desc">Use the model the Ollama endpoint already has loaded.</span>
+  </div>
+  <div class="prow">
+    <span class="p-name">warmup</span>
+    <span class="p-type">boolean</span>
+    <span class="p-desc">Keep a local endpoint's prompt cache warm.</span>
   </div>
   <div class="prow">
     <span class="p-name">runtime</span>

@@ -4927,6 +4927,8 @@ paths:
                     Only for a provider with a configurable endpoint; validated before it is stored.
                     Empty means "back to the default", so it is refused for a provider that has none.
                 community: { type: boolean, description: Offer the cohort comparison on this instance. }
+                useLoadedModel: { type: boolean, description: 'Compatible endpoint that is an Ollama server: use the model it already has in memory (GET /api/ps), the chosen model only when none is loaded.' }
+                warmup: { type: boolean, description: 'Ping a local endpoint at boot and every half hour to keep its prompt cache warm (default true).' }
                 caps:
                   type: object
                   properties:
@@ -7608,6 +7610,8 @@ components:
             instanceDaily: { type: integer }
         maxMessageLen: { type: integer, description: 'How long a chat message, refinement or review note can be (200–4000, default 1000).' }
         community: { type: boolean }
+        useLoadedModel: { type: boolean, description: Use the model the Ollama endpoint already has loaded. }
+        warmup: { type: boolean, description: Keep a local endpoint's prompt cache warm. }
         runtime:
           type: object
           description: The live check performed while answering this request.

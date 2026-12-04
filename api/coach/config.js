@@ -108,6 +108,13 @@ const DEFAULTS = {
   // ~12k of the 16k thinking). The admin route clamps a write to [floor, ceiling]; the adapter's
   // own MAX_OUTPUT_TOKENS is the fallback for callers that configure nothing (the phone, warmup).
   maxOutputTokens: MAX_OUTPUT_TOKENS,
+  // A compatible endpoint that is an Ollama server: name whichever model it already has in
+  // memory instead of the chosen one, so the Coach never evicts a model another app is using
+  // (loaded-model.js). The chosen model stays the fallback.
+  useLoadedModel: false,
+  // Ping a local endpoint at boot and every half hour so its prompt cache holds the Coach's
+  // rules (warmup.js). Off frees the model for other apps between Coach runs.
+  warmup: true,
   log: []
 };
 export const MAX_MESSAGE_LEN_FLOOR = 200;
