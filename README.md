@@ -3,7 +3,7 @@
 **🇮🇹 Versione non ufficiale di [openGym](https://github.com/DuarteSantos8/openGym) con funzioni in più, da provare.**
 **🇬🇧 An unofficial build of [openGym](https://github.com/DuarteSantos8/openGym) with extra features, for anyone to try.**
 
-Basata su openGym **1.4.6** (il calendario dell'Avvento e la neve da scuotere, le novità mostrate dopo un aggiornamento, i manubri che hai davvero in palestra, l'allenamento passato scritto a mano, la tua rampa di riscaldamento, Home e Statistiche da ordinare come vuoi, un gran giro di migliorie per gli orologi, il giapponese…), con le aggiunte qui sotto. · *Based on openGym **1.4.6** (the advent calendar and snow you can shake, what's new after an update, the dumbbells your gym really has, a past workout typed out, your own warm-up ramp, Home and Stats yours to arrange, a big round for the watches, Japanese…), with the additions below.*
+Basata su openGym **1.4.7** (massimale di allenamento con 5/3/1 e accumulo/intensificazione, serie a cedimento e serie principale con scalare in percentuale, la routine aggiornata dopo un allenamento che è andato diversamente, più routine nella stessa data, l'immagine con tutte le serie, esercizi chiave e sezioni di Statistiche nel tuo ordine, note della routine, ebraico, finlandese e catalano…), con le aggiunte qui sotto. · *Based on openGym **1.4.7** (a training max with 5/3/1 and accumulation / intensification, sets to failure and a top set with % back-offs, the routine updated after a workout that drifted from it, several routines on one date, the picture with every set, key lifts and Stats sections in your order, routine notes, Hebrew, Finnish and Catalan…), with the additions below.*
 
 Non è il progetto ufficiale né è affiliato con esso. Le stesse modifiche sono proposte all'originale come pull request ([#590](https://github.com/DuarteSantos8/openGym/pull/590), [#680](https://github.com/DuarteSantos8/openGym/pull/680), [#681](https://github.com/DuarteSantos8/openGym/pull/681), [#722](https://github.com/DuarteSantos8/openGym/pull/722), [#871](https://github.com/DuarteSantos8/openGym/pull/871), [#872](https://github.com/DuarteSantos8/openGym/pull/872), [#873](https://github.com/DuarteSantos8/openGym/pull/873), [#879](https://github.com/DuarteSantos8/openGym/pull/879)). Licenza AGPL-3.0-or-later, come l'originale.
 *Not the official project and not affiliated with it. The same changes are proposed upstream as pull requests. AGPL-3.0-or-later, like the original.*
@@ -160,7 +160,7 @@ if you want to try it before installing anything.
   everything as one JSON file, or your workouts and body data as a spreadsheet (CSV).
 - Share a plan as a small file or print it as a PDF.
 - Optional admin dashboard with invite-only signup and an activity log.
-- 26 languages, including right-to-left Arabic and Persian, and Traditional Chinese. Exercise names and
+- 27 languages, including right-to-left Arabic, Persian and Hebrew, and Traditional Chinese. Exercise names and
   instructions are translated for most of them.
 
 **On the phone and the wrist**

@@ -1,5 +1,5 @@
 import { t } from '../lib/i18n.js'
-import { fmtDate } from '../lib/format.js'
+import { fmtDate } from '../lib/format.ts'
 import { SEGMENTS, segType } from '../../../api/health/composition.js'
 import { sourceLabel } from '../lib/health/providers.js'
 

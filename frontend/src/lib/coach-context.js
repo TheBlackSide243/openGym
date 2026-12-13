@@ -9,7 +9,7 @@
 // planned or extra, targets and logged sets — no notes, media or device bookkeeping. Health
 // readings are not added here: the payload builder takes them from the profile, and only for a
 // question about the body.
-import { isWarmupRow } from './workout-model.js'
+import { isWarmupRow } from './workout-model.ts'
 
 const SET_KEYS = ['w', 'r', 'sec', 'min', 'speed', 'rir', 'rpe']
 

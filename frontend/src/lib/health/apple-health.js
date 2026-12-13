@@ -21,7 +21,7 @@
 // Thousands of heart-rate samples a day would not fit the synced profile (the server takes 5 MB
 // per document), which is why nothing but body readings and workouts arrives sample by sample.
 import { MOBILE } from '../mobile.js'
-import { isoOf } from '../format.js'
+import { isoOf } from '../format.ts'
 import { TYPES, canonical, hourlyFrom } from '../../../../api/health/catalogue.js'
 import { APPLE_HEALTH, createFolder } from '../../../../api/health/fold.js'
 

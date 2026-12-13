@@ -8,7 +8,7 @@
 // A freestyle session has no plan, so nothing in it is extra. An exercise swapped in for a planned
 // one takes that one's place and stays planned; a routine brought in whole ("Add routine") is
 // planned too, by that routine.
-import { isWarmupRow } from './workout-model.js'
+import { isWarmupRow } from './workout-model.ts'
 
 export const isExtra = entry => entry?.extra === true
 

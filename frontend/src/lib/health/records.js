@@ -29,7 +29,7 @@
 // (pushState); the account's id is the document's, so a record carries none of its own.
 import { HEALTH_METRICS, metricOf } from './metrics.js'
 import { EXTRA_FIELDS, trimImported } from '../../../../api/health/catalogue.js'
-import { isoOf, uid, weekKey } from '../format.js'
+import { isoOf, uid, weekKey } from '../format.ts'
 
 export const MANUAL = 'manual'
 const list = v => (Array.isArray(v) ? v : [])

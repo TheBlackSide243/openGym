@@ -10,7 +10,7 @@
 // make it disagree with the rest of the app.
 import { metricOf } from './metrics.js'
 import { speedUnitOf } from '../speed.js'
-import { t, dateLocale } from '../i18n-core.js'
+import { t, dateLocale } from '../i18n-core.ts'
 
 export const KG_PER_LB = 0.45359237
 export const CM_PER_IN = 2.54

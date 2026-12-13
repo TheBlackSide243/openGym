@@ -6,7 +6,7 @@ import { describe, expect, it } from 'vitest'
 import { LEVELS, MAX_IMPORTED, TYPES, WORKOUTS, trimImported } from '../../../../api/health/catalogue.js'
 import { GROUPS, HEALTH_METRICS } from './metrics.js'
 import { normalizeHealthState } from './records.js'
-import { mergeHealth } from '../sync-merge.js'
+import { mergeHealth } from '../sync-merge.ts'
 
 const packs = import.meta.glob('../../locales/*.js', { eager: true })
 

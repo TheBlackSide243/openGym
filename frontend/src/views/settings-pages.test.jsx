@@ -305,9 +305,6 @@ describe('the search lands on a row', () => {
     'integrations: Strava', 'integrations: openNutrition', // brand names, not translated: the Integrations page's own words find them
     'renpho: Second account', 'renpho: E-mail', 'renpho: Password', 'renpho: Region', // Plus: RENPHO's sign-in form, found as Connect RENPHO
     'live: Effort', // reads "Effort (RIR)" once effort is on; "Effort per set" answers the word
-    // Plus: the two rows Seasonal themes shows only in December (openGym 1.4.6), which the search
-    // does not list: without them this test fails on every day of December, as it does upstream.
-    'themes: Shake for a snow globe', 'themes: Advent calendar',
   ])
   // The other way round (#1105): every row a page shows can be found, so a new row cannot slip
   // past the search. A row that opens a page (a sub-page, or Zepp inside Watches) counts through

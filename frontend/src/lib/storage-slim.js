@@ -6,7 +6,7 @@
 // rest stays where it is, on the server and in the phone's own file (nativePersist): health records
 // sync as a union by id (lib/sync-merge.js), so a reading missing from this copy is one this copy
 // does not hold, never one deleted, and the next pull brings it back.
-import { isoOf } from './format.js'
+import { isoOf } from './format.ts'
 
 // Tried in this order once the whole copy is refused: 90 days, then 30, then no readings at all.
 export const SLIM_DAYS = [90, 30, 0]

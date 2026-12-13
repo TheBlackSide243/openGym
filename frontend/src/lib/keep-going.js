@@ -3,7 +3,7 @@
 // the exercises you most often add to your routines' sessions on top of the plan, one tap from
 // joining this one. Finish and Continue stay as they were.
 import { t } from './i18n.js'
-import { isWarmupRow } from './workout-model.js'
+import { isWarmupRow } from './workout-model.ts'
 
 /** The lines, one picked each time the sheet opens. A function so they follow the language. */
 export const keepGoingLines = () => [

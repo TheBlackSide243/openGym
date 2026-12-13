@@ -6,7 +6,7 @@
 // the file again.
 
 import { importId } from './import-csv.js'
-import { isWarmupRow, completedVolumeOf } from './workout-model.js'
+import { isWarmupRow, completedVolumeOf } from './workout-model.ts'
 
 /**
  * Every exercise the parsed file brings, once by id: how many sets and workouts it has and

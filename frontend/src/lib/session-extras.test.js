@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import { isExtra, plannedExerciseCount, sessionPlanSummary } from './session-extras.js'
-import { buildCompletedWorkout } from './finish-workout.js'
+import { buildCompletedWorkout } from './finish-workout.ts'
 import { swapActiveExercise } from './active-exercise-swap.js'
 import { todayForCoach } from './coach-context.js'
-import { workoutVolume } from './history.js'
+import { workoutVolume } from './history.ts'
 
 const set = (w, r, done = true) => ({ w, r, done })
 const planned = (id, sets) => ({ id, rid: 'tue', target: { sets: 3, reps: 10 }, sets })

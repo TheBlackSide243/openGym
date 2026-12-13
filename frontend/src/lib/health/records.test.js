@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isoOf } from '../format.js'
+import { isoOf } from '../format.ts'
 import {
   makeRecord, normalizeHealthState, importRecords, withoutSource, compositionMeasurements, saveComposition,
   deleteComposition, distinctWorkouts, bridgeWeights, weighInsWithoutSource, dailyValues, derivedBmi, latestOf, seriesOf, historyOf, importId,
@@ -7,7 +7,7 @@ import {
 import { readingsFromSamples, readingsFromDays, readingsFromHours, readingsFromSleep, APPLE_HEALTH } from './apple-health.js'
 import { applyReadings, readSince, FIRST_DAYS, OVERLAP_DAYS } from './sync.js'
 import { toDisplay, fromDisplay, displayUnit, fmtHealth, fmtHealthDelta, fmtMinutes, fmtFeetInches } from './units.js'
-import { mergeHealth, mergeStates, stampChange, stampHealth } from '../sync-merge.js'
+import { mergeHealth, mergeStates, stampChange, stampHealth } from '../sync-merge.ts'
 
 const T = new Date('2026-10-10T07:30:00').getTime()
 const AH = APPLE_HEALTH
