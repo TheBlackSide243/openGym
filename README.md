@@ -1,12 +1,5 @@
 # openGym Plus
 
-> [!WARNING]
-> **🇮🇹 Progetto chiuso (dicembre 2026).** openGym Plus non viene più aggiornata: l'ultima versione è la [1.4.7.1](https://github.com/TheBlackSide243/openGym/releases/tag/plus-1.4.7.1), niente più immagini Docker, IPA o build TestFlight. Usa l'originale, [openGym](https://github.com/DuarteSantos8/openGym).
-> Per tornare a openGym con un server Plus: ferma Plus, fai una copia della cartella dati e fai partire openGym 1.4.7 o successiva sulla stessa cartella, con lo stesso `ORIGIN` e `RP_ID`. Profili, password, passkey, allenamenti e routine restano. Quello che esiste solo in Plus (area Salute, RENPHO, musica, regolazioni e foto del macchinario) resta nel file ma openGym non lo mostra.
->
-> **🇬🇧 Project closed (December 2026).** openGym Plus is no longer updated: the last version is [1.4.7.1](https://github.com/TheBlackSide243/openGym/releases/tag/plus-1.4.7.1), with no further Docker images, IPAs or TestFlight builds. Use the original, [openGym](https://github.com/DuarteSantos8/openGym).
-> To go back to openGym from a Plus server: stop Plus, copy the data folder and start openGym 1.4.7 or later on that same folder, with the same `ORIGIN` and `RP_ID`. Profiles, passwords, passkeys, workouts and routines stay. What exists only in Plus (the Health area, RENPHO, music, machine settings and photos) stays in the file but openGym does not show it.
-
 **🇮🇹 Versione non ufficiale di [openGym](https://github.com/DuarteSantos8/openGym) con funzioni in più, da provare.**
 **🇬🇧 An unofficial build of [openGym](https://github.com/DuarteSantos8/openGym) with extra features, for anyone to try.**
 
